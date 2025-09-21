@@ -1,0 +1,32 @@
+[project]
+name = "agent"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "langgraph",
+    "langsmith",
+    "langchain",
+    "langchain_community",
+    "langchain_openai",
+    "wikipedia",
+    "IPython",
+    "jinja2",
+    "langchain_huggingface",
+    "sentence-transformers",
+    "pypdf",
+#    "unstructured",
+#    "pdfminer",
+    "graypy"
+]
+
+[tool.ruff]
+line-length = 160
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "I"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
